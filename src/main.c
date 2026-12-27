@@ -41,8 +41,8 @@ int main(int argc, char *argv[])
     while (1)
     {
         // Define transformation parameters
-        double angle_x = (i += 0.075);
-        double angle_y = (j += 0.05);
+        double angle_x = (i += 0.75);
+        double angle_y = (j += 0.5);
         double angle_z = 0;
         double tx = 0, ty = 2.2, tz = 10;
         double sx = 1, sy = 1, sz = 1;
